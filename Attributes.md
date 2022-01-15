@@ -23,10 +23,10 @@ public void OnBeforeSerialize()
     UpdateKeys();
 }
 
-```public void OnValidate()```
-```{```
-    ```UpdateKeys();```
-```}```
+public void OnValidate()
+{
+    UpdateKeys();
+}
 
 [ContextMenu("Update keys")]
 public void UpdateKeys()
