@@ -1,4 +1,4 @@
-namespace SeriousLib.Attributes
+_**namespace SeriousLib.Attributes**_
 
 Attribute ListToPopup allow create Popup menu in inspector from List<string> collection.
 
