@@ -16,13 +16,13 @@ Just put it on the scene, don't put it inside another game object.
 
 **Settings:**
 
-**languageByDefault** - your default language if translation not found
+* **languageByDefault** - your default language if translation not found
 
-**currentLanguage** - your current language
+* **currentLanguage** - your current language
 
-**translations** - all text assets with translations
+* **translations** - all text assets with translations
 
-**autoDetectLanguage** - if checked will set your current Language to the system language
+* **autoDetectLanguage** - if checked will set your current Language to the system language
 
 **API:**
 
