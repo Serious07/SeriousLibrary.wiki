@@ -14,7 +14,8 @@ public static List<string> tmpAllKeys;
 
 ...
 
-[SerializeField, ListToPopup(typeof(TextLocalizer), "tmpAllKeys")]
+[SerializeField]
+[ListToPopup(typeof(TextLocalizer), "tmpAllKeys")]
 private string key;
 
 ...
