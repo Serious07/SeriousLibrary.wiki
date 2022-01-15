@@ -3,13 +3,13 @@
 namespace SeriousLib.Coordinates
 ```
 
-### Coordinates class
+# Coordinates class
 
-**Description:**
+## Description:
 
 This class allows getting different coordinates between screen position and world position.
 
-**Examples:**
+## Examples:
 
 ```C#
 // Get world position under the mouse cursor
