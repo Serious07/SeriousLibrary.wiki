@@ -41,6 +41,8 @@ public List<string> GetAllKeys()
 
 **Text asset example:**
 
-```HELLO := Hello!
+```
+HELLO := Hello!
 CAT := Cat
-DOG := Dog```
+DOG := Dog
+```
