@@ -1,4 +1,7 @@
-`namespace SeriousLib.Coordinates`
+**Namespace:**
+```C#
+namespace SeriousLib.Coordinates
+```
 
 # Coordinates class
 
