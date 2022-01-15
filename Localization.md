@@ -25,7 +25,9 @@ Just put it on the scene, don't put it inside another game object.
 * **autoDetectLanguage** - if checked will set your current Language to the system language
 
 In-text assets use **" := "** to split key and value.
+
 Each line in text file new pair key-value.
+
 Each text file different language.
 
 **API:**
