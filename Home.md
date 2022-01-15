@@ -4,13 +4,10 @@ A helpful library that will contain basic features that almost every Unity proje
 
 # Intallation
 
-Open Window -> Package Manager in Unity
-
-Press "+" button then press "Add package from git URL"
-
-Paste https://github.com/Serious07/SeriousLibrary.git here.
-
-Wait a bit, done you ready to use SeriousLibrary!
+1. Open Window -> Package Manager in Unity
+2. Press "+" button then press "Add package from git URL"
+3. Paste https://github.com/Serious07/SeriousLibrary.git here.
+4. Wait a bit, done you ready to use SeriousLibrary!
 
 # SeriousLib Modules
 
