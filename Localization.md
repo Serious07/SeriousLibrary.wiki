@@ -6,15 +6,15 @@ namespace SeriousLib.Localization
 
 # LocalizationData
 
-## Description:
+## Description
 
 Singleton holds all data for localization and basic settings.
 
-## Usage:
+## Usage
 
 Just put it on the scene, don't put it inside another game object.
 
-## Settings:
+## Settings
 
 * **languageByDefault** - your default language if translation not found
 
@@ -30,7 +30,7 @@ Each line in text file new pair key-value.
 
 Each text file different language.
 
-## API:
+## API
 
 ```C#
 // Get a localized string with key and language
@@ -64,7 +64,7 @@ DOG := Собака
 ## Description
 Unity component that uses to load a text value by key into UnityEngine.UI Text Component
 
-## Usage:
+## Usage
 Add Component to the game object that has UnityEngine.UI Text Component, and select localization key from the list.
 
 # TextLocalizerTMPro
@@ -72,5 +72,5 @@ Add Component to the game object that has UnityEngine.UI Text Component, and sel
 ## Description
 Unity component that uses to load a text value by key into TMPro TextMeshProUGUI Component
 
-## Usage:
+## Usage
 Add Component to the game object that has TMPro TextMeshProUGUI Component, and select localization key from the list.
