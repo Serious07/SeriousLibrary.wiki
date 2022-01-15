@@ -23,7 +23,7 @@ public static List<string> tmpAllKeys;
 ```
 
 ```C#
-// string field with attribute
+// string field with attribute, TextLocalizer - class name
 [SerializeField]
 [ListToPopup(typeof(TextLocalizer), "tmpAllKeys")]
 private string key;
