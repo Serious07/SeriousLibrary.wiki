@@ -6,6 +6,10 @@ namespace SeriousLib.Inspector
 
 ### GridObjectsRenamer
 
+**Description:**
+
+just add a component to the parent object and rename child objects
+
 **Example:**
 
 ```C#
