@@ -22,7 +22,7 @@ public class MouseInputReader : SingletonMono<MouseInputReader>
 ```
 
 ```C#
-// Actions
+// Actions returns mouse position on screen
 // On Mouse Button Down
 public static Action<Vector3> onMouseLeftButtonDown;
 public static Action<Vector3> onMouseRightButtonDown;
