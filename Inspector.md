@@ -8,7 +8,7 @@ namespace SeriousLib.Inspector
 
 **Description:**
 
-just add a component to the parent object and rename child objects
+Just add a component to the parent object and rename child objects, names grid based.
 
 **Example:**
 
