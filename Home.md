@@ -4,6 +4,6 @@
 * [Coordinates](https://github.com/Serious07/SeriousLibrary/wiki/Coordinates)
 * [Inspector](https://github.com/Serious07/SeriousLibrary/wiki/Inspector)
 * [Input](https://github.com/Serious07/SeriousLibrary/wiki/Input)
-* Localization
+* [Localization](https://github.com/Serious07/SeriousLibrary/wiki/Localization)
 * Singleton
 * UI
