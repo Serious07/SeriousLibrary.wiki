@@ -4,17 +4,17 @@
 namespace SeriousLib.Attributes
 ```
 
-### ListToPopup
+# ListToPopup
 
-**Description:**
+## Description:
 
 Attribute **ListToPopup** allow create Popup menu in inspector from List<string> collection.
 
-**Requirements:**
+## Requirements:
 
 `ISerializationCallbackReceiver` interface required for correct serialization.
 
-**Example:**
+## Example:
 
 ```C#
 // Required vars
