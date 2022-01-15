@@ -1,6 +1,6 @@
 # Description
 
-A helpful library that will contain basic features that almost every project required.
+A helpful library that will contain basic features that almost every Unity project required.
 
 # SeriousLib Modules
 
