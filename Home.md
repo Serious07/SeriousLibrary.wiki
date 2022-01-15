@@ -1,7 +1,7 @@
 # SeriousLib Modules
 
 * [Attributes](https://github.com/Serious07/SeriousLibrary/wiki/Attributes)
-* Coordinates
+* [Coordinates](https://github.com/Serious07/SeriousLibrary/wiki/Coordinates)
 * Inspector
 * Input
 * Localization
