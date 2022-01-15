@@ -4,6 +4,8 @@
 namespace SeriousLib.Inspector
 ```
 
+### GridObjectsRenamer
+
 **Example:**
 
 ```C#
