@@ -1,4 +1,4 @@
-_**namespace:**_
+**Namespace:**
 
 ```C#
 namespace SeriousLib.Attributes
