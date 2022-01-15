@@ -10,6 +10,10 @@ namespace SeriousLib.Input
 
 Singleton to read and react to mouse Inputs based on observer pattern (Uses Actions)
 
+**Usage:**
+
+Add into the scene to work with it.
+
 **Example:**
 
 ```C#
