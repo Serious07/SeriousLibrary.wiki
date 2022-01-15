@@ -4,7 +4,7 @@ Attribute **ListToPopup** allow create Popup menu in inspector from List<string>
 
 **Requirements:**
 
-_**ISerializationCallbackReceiver**_ interface required for correct serialization.
+`ISerializationCallbackReceiver` interface required for correct serialization.
 
 **Example:**
 
