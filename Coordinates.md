@@ -5,11 +5,11 @@ namespace SeriousLib.Coordinates
 
 # Coordinates class
 
-## Description:
+## Description
 
 This class allows getting different coordinates between screen position and world position.
 
-## Examples:
+## API
 
 ```C#
 // Get world position under the mouse cursor
