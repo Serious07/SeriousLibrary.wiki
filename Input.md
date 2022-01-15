@@ -6,15 +6,15 @@ namespace SeriousLib.Input
 
 # MouseInputReader
 
-## Description:
+## Description
 
 Singleton to read and react to mouse Inputs based on observer pattern (Uses Actions)
 
-## Usage:
+## Usage
 
 Add into the scene to work with it. Don't add it inside another parent object.
 
-## API:
+## API
 
 ```C#
 // Class name
