@@ -1,3 +1,7 @@
+# Description
+
+A helpful library that will contain basic features that almost every project required.
+
 # SeriousLib Modules
 
 * [Attributes](https://github.com/Serious07/SeriousLibrary/wiki/Attributes)
