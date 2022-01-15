@@ -12,7 +12,7 @@ Singleton to read and react to mouse Inputs based on observer pattern (Uses Acti
 
 **Usage:**
 
-Add into the scene to work with it.
+Add into the scene to work with it. Don't add it inside another parent object.
 
 **Example:**
 
