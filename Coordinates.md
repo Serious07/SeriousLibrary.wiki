@@ -2,6 +2,10 @@
 
 # Coordinates class
 
+This class allows getting different coordinates between screen position and world position.
+
+**Examples:**
+
 `public static Vector3 GetWorldPosition()` - Get world position under mouse cursor
 
 `public static Vector3 GetWorldPosition(Vector3 screenPosition)` - Get world coordinates based on screen coordinates and main scene camera
