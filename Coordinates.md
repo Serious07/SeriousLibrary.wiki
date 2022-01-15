@@ -6,14 +6,18 @@ This class allows getting different coordinates between screen position and worl
 
 **Examples:**
 
-* ```C# public static Vector3 GetWorldPosition()```
+* ```C#
+public static Vector3 GetWorldPosition()```
 Get world position under the mouse cursor
 
-* ```C# public static Vector3 GetWorldPosition(Vector3 screenPosition)```
+* ```C#
+public static Vector3 GetWorldPosition(Vector3 screenPosition)```
 Get world coordinates based on screen coordinates and main scene camera
 
-* ```C# public static Vector3 GetWorldPosition(Camera cam, Vector3 screenPosition)```
+* ```C#
+public static Vector3 GetWorldPosition(Camera cam, Vector3 screenPosition)```
 Get world coordinates based on screen coordinates and specific camera
 
-* ```C# public static bool isPointerOverUI()```
+* ```C#
+public static bool isPointerOverUI()```
 Return true if mouse pointer over Unity UI Object
