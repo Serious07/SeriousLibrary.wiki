@@ -36,3 +36,4 @@ public void UpdateKeys()
     allKeys = LocalizationData.instance.GetAllKeys();
     tmpAllKeys = allKeys;
 }
+```
