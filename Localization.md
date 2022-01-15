@@ -38,3 +38,9 @@ public string GetLocalizedText(string key)
 // Get all available kays
 public List<string> GetAllKeys()
 ```
+
+**Text asset example:**
+
+```HELLO := Hello!
+CAT := Cat
+DOG := Dog```
