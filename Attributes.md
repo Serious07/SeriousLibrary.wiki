@@ -1,4 +1,4 @@
-# _**namespace SeriousLib.Attributes**_
+```C# namespace SeriousLib.Attributes```
 
 Attribute **ListToPopup** allow create Popup menu in inspector from List<string> collection.
 
