@@ -4,17 +4,17 @@
 namespace SeriousLib.Localization
 ```
 
-### LocalizationData
+# LocalizationData
 
-**Description:**
+## Description:
 
 Singleton holds all data for localization and basic settings.
 
-**Usage:**
+## Usage:
 
 Just put it on the scene, don't put it inside another game object.
 
-**Settings:**
+## Settings:
 
 * **languageByDefault** - your default language if translation not found
 
@@ -30,7 +30,7 @@ Each line in text file new pair key-value.
 
 Each text file different language.
 
-**API:**
+## API:
 
 ```C#
 // Get a localized string with key and language
@@ -43,7 +43,7 @@ public string GetLocalizedText(string key)
 public List<string> GetAllKeys()
 ```
 
-**Text asset example:**
+## Text asset example:
 
 **English:**
 ```
