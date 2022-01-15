@@ -58,3 +58,19 @@ HELLO := Здраствуй!
 CAT := Кот
 DOG := Собака
 ```
+
+# TextLocalizer
+
+## Description
+Unity component that uses to load a text value by key into UnityEngine.UI Text Component
+
+## Usage:
+Add Component to the game object that has UnityEngine.UI Text Component, and select localization key from the list.
+
+# TextLocalizerTMPro
+
+## Description
+Unity component that uses to load a text value by key into TMPro TextMeshProUGUI Component
+
+## Usage:
+Add Component to the game object that has TMPro TextMeshProUGUI Component, and select localization key from the list.
